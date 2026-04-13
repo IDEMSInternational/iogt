@@ -300,6 +300,7 @@ cryptography==42.0.8 \
     # via
     #   -r requirements.txt
     #   http-ece
+    #   msal
     #   py-vapid
     #   pyjwt
     #   pywebpush
@@ -643,6 +644,9 @@ markdown==3.6 \
     # via
     #   -r requirements.txt
     #   wagtail-markdown
+msal==1.31.0 \
+    --hash=sha256:96bc37cff82ebe4b160d5fc0f1196f6ca8b50e274ecd0ec5bf69c438514086e7
+    # via -r requirements.txt
 oauthlib==3.2.2 \
     --hash=sha256:8139f29aac13e25d502680e9e19963e83f16838d48a0d71c287fe40e7067fbca \
     --hash=sha256:9859c40929662bec5d64f34d01c99e093149682a3f38915dc0655d5a633dd918
@@ -775,6 +779,10 @@ pycparser==2.22 \
     # via
     #   -r requirements.txt
     #   cffi
+pygments==2.20.0 \
+    --hash=sha256:6757cd03768053ff99f3039c1a36d6c0aa0b263438fcab17520b30a303a82b5f \
+    --hash=sha256:81a9e26dd42fd28a23a2d169d86d7ac03b46e2f8b59ed4698fb4785f946d0176
+    # via pytest
 pyjwt[crypto]==2.8.0 \
     --hash=sha256:57e28d156e3d5c10088e0c68abb90bfac3df82b40a71bd0daa20c65ccd5c23de \
     --hash=sha256:59127c392cc44c2da5bb3192169a91f429924e17aff6534d70fdc02ab3e04320
@@ -782,14 +790,15 @@ pyjwt[crypto]==2.8.0 \
     #   -r requirements.txt
     #   django-allauth
     #   djangorestframework-simplejwt
+    #   msal
 pysocks==1.7.1 \
     --hash=sha256:08e69f092cc6dbe92a0fdd16eeb9b9ffbc13cadfe5ca4c7bd92ffb078b293299 \
     --hash=sha256:2725bd0a9925919b9b51739eea5f9e2bae91e83288108a9ad338b2e3a4435ee5 \
     --hash=sha256:3f8804571ebe159c380ac6de37643bb4685970655d3bba243530d6558b799aa0
     # via urllib3
-pytest==8.2.2 \
-    --hash=sha256:c434598117762e2bd304e526244f67bf66bbd7b5d6cf22138be51ff661980343 \
-    --hash=sha256:de4bb8104e201939ccdc688b27a89a7be2079b22e2bd2b07f806b6ba71117977
+pytest==9.0.3 \
+    --hash=sha256:2c5efc453d45394fdd706ade797c0a81091eccd1d6e4bccfcd476e2b8e0ab5d9 \
+    --hash=sha256:b86ada508af81d19edeb213c681b1d48246c1a91d304c6c81a427674c17eb91c
     # via
     #   -r requirements.dev.in
     #   pytest-django
@@ -898,6 +907,7 @@ requests==2.32.3 \
     #   -r requirements.txt
     #   django-allauth
     #   django-translation-manager
+    #   msal
     #   pywebpush
     #   requests-oauthlib
     #   wagtail
@@ -1108,13 +1118,3 @@ xlwt==1.3.0 \
     # via
     #   -r requirements.txt
     #   tablib
-msal==1.31.0 \
-    --hash=sha256:96bc37cff82ebe4b160d5fc0f1196f6ca8b50e274ecd0ec5bf69c438514086e7
-    # via
-    # -r requirements.txt
-    # msal
-django-anymail==10.3 \
-    --hash=sha256:35d8ec20b06000af3c1638492e32f416fd1a584f0a572cded03f1bc570169ed0
-    # via
-    # -r requirements.txt
-    # django-anymail
